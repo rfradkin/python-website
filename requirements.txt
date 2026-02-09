@@ -1,0 +1,5 @@
+fastapi>=0.100.0
+uvicorn
+starlette>=0.27.0
+foldset @ git+https://github.com/Foldset/sdks.git@main#subdirectory=python/core
+foldset-fastapi @ git+https://github.com/Foldset/sdks.git@main#subdirectory=python/fastapi
